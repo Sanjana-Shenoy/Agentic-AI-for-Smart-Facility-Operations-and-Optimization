@@ -37,7 +37,7 @@ It is a Multi-agent System with 5 agents performing specific task
 4. **Machine Explorer:** Asset-level telemetry deep dive featuring 5 real-time indicator arc gauges, pass/fail failure mode badges, and automated SQLite work order logging.
 5. **AI Maintenance Assistant:** On-demand natural language diagnostics powered by a local Llama 3.2 instance via Ollama.
 6. **Work Order Console:** Full CRUD management for maintenance records, active repair tracking, and one-click PDF telemetry sheet exports.
-7. **Module 7: Preventive Maintenance:** Recurring service scheduling (Daily to Annual), interactive step-by-step checklists, and AI-driven frequency scaling for high-wear assets ($Tool\ Wear > 180\ \text{min}$).
+7. **Preventive Maintenance:** Recurring service scheduling (Daily to Annual), interactive step-by-step checklists, and AI-driven frequency scaling for high-wear assets ($Tool\ Wear > 180\ \text{min}$).
 
 ---
 
