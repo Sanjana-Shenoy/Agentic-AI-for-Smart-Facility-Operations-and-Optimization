@@ -7,6 +7,7 @@ An end-to-end industrial analytics, predictive maintenance, and operational mana
 ## Overview
 
 The ** Agentic AI for Smart Facility Operations and Optimization** connects raw Industrial IoT (IIoT) telemetry with shop-floor execution. It combines Exploratory Data Analysis (EDA), real-time sensor monitoring, automated failure detection, local Generative AI diagnostics via Ollama, and full lifecycle work-order management.
+It is a Multi-agent System with 5 agents performing specific task
 
 ### Key Capabilities
 * **Predictive Maintenance:** Real-time multi-variable anomaly detection ($TWF, HDF, PWF, OSF, RNF$).
